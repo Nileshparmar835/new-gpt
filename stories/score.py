@@ -1,37 +1,16 @@
-import json,subprocess as sp,parselmouth as pm,numpy as np
-from parselmouth.praat import call
+import json,subprocess as sp,numpy as np
 from scipy.signal import butter,sosfilt
 from scipy.io import wavfile as wav
 from pathlib import Path
-d=Path('film');B=json.load(open(d/'timeline.json'));sr,v=wav.read(d/'Hindi.wav');v=v.astype(float)/32768;N=len(v)
-def band(a,lo,hi):return sosfilt(butter(2,[lo,hi],fs=sr,output='sos',btype='bandpass'),a)
+from performance import direct
+d=Path('film')
+B=json.load(open(d/'timeline.json',encoding='utf8'))
 story=json.load(open(d/'Story.json',encoding='utf8'))['brief']
 assert [b['text'] for b in B]==[b['line'] for b in story['beats']], 'Recompile and synthesize after editing script'
-contours={'hook':[.5,1.8,-.6],'setup':[.7,.2,-.2],'clue':[.3,-.5,1,-.3],'escalation':[.4,1.4,.3],'choice':[1.1,.7,-.4],'reveal':[.2,-.6,-1],'payoff':[.4,-.4,-1.5]}
-curves=[beat.get('pitch',contours[beat['stage']]) for beat in story['beats']]
-def perform(a,curve):
- m=call(pm.Sound(a,sr),'To Manipulation',.008,68,410)
- tier=call(m,'Extract pitch tier')
- n=call(tier,'Get number of points')
- for j in range(1,n+1):
-  sec=call(tier,'Get time from index',j)
-  value=call(tier,'Get value at index',j)
-  delta=np.interp(sec*sr/len(a),np.linspace(0,1,len(curve)),curve)
-  call(tier,'Remove point',j)
-  call(tier,'Add point',sec,value*2**(delta/12))
- call([tier,m],'Replace pitch tier')
- return call(m,'Get resynthesis (overlap-add)').values[0][:len(a)]
-def stamp(n):return B[n-1]['start']
+sr,v=direct(d,B,story['beats'])
+N=len(v)
+def band(a,lo,hi):return sosfilt(butter(2,[lo,hi],fs=sr,output='sos',btype='bandpass'),a)
 def put(name,x):wav.write(d/(name+'.wav'),sr,np.int16(np.clip(x,-.99,.99)*32767))
-for b,curve in zip(B,curves):
- n=b['n'];i=int(b['start']*sr);j=int(b['end']*sr)
- a=perform(v[i:j],curve);q=np.linspace(0,1,len(a))
- a*=np.interp(q,np.linspace(0,1,len(curve)),np.clip(1+np.array(curve)*.085,.7,1.24))
- if story['beats'][n-1].get('phone'):a=band(a,255,3810)*1.06
- a[:300]*=np.linspace(0,1,300);a[-600:]*=np.linspace(1,0,600)
- v[i:j]=.93*np.tanh(a*1.15)
- b['cue']=b['start']
-put('Performance',v)
 env=np.sqrt((np.pad(v,(0,-N%1600)).reshape(-1,1600)**2).mean(1));json.dump(np.minimum(1,env*8).tolist(),open(d/'env.json','w'))
 T=np.arange(N)/sr;M=np.zeros(N);F=M.copy();rng=np.random.default_rng(122)
 def event(s,duration,f,g,kind='tap'):

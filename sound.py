@@ -3,8 +3,10 @@ from scipy.io import wavfile as wav
 from scipy.ndimage import gaussian_filter1d
 from scipy.signal import butter,sosfilt
 def mix(folder):
- sr,v=wav.read(folder/'Hindi.wav');v=v.astype(float)/32768;N=len(v);rng=np.random.default_rng(43)
- beats=json.load(open(folder/'timeline.json'));env=np.sqrt((np.pad(v,(0,-N%1600)).reshape(-1,1600)**2).mean(1))
+ from performance import direct
+ beats=json.load(open(folder/'timeline.json',encoding='utf8'))
+ sr,v=direct(folder,beats);N=len(v);rng=np.random.default_rng(43)
+ env=np.sqrt((np.pad(v,(0,-N%1600)).reshape(-1,1600)**2).mean(1))
  json.dump(np.minimum(1,env*9).tolist(),open(folder/'env.json','w'))
  music=np.zeros(N);fx=music.copy();amb=sosfilt(butter(2,850,fs=sr,output='sos'),rng.normal(0,.025,N))
  def add(a,start,dur,hz,gain,style):

@@ -1,5 +1,8 @@
 # Research and write an original suspense short
 
+For voice production read VOICE.md. Assign an acting intention to each line. Audition the hook, emotional peak and payoff with voice_lab.py, retake weak phrases and check the mastered audio. Use the selected take cache in the episode folder. Preserve the user's requested language and actor choices.
+
+
 Use this path before production for original fiction. The user supplies only a topic through /create-video or /direct-fiction. Claude does the research, writing, judging and shot design. Python validates structure, ranks editorial scores, compares local scripts and writes production inputs. Never send the user away to fill in JSON.
 
 ## 1 • Research and test the premise

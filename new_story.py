@@ -7,9 +7,10 @@ if len(sys.argv)!=2 or not re.fullmatch('[A-Za-z][A-Za-z0-9_-]{0,55}',sys.argv[1
 p=root/sys.argv[1]
 p.mkdir()
 (p/'film').mkdir()
-for name in ['run.py','voice.py','stage.mjs','art.mjs','render.mjs','export.py','board.py','dictionary.json','requirements.txt','package.json','package-lock.json','models.lock','THIRD-PARTY.md']:
+for name in ['run.py','stage.mjs','art.mjs','render.mjs','export.py','board.py','dictionary.json','requirements.txt','package.json','package-lock.json','models.lock','THIRD-PARTY.md']:
  shutil.copy2(root/'Echo'/name,p/name)
 for name in ['analysis','extras']:shutil.copytree(root/name,p/name)
+for name in ['voice.py','performance.py']:shutil.copy2(root/name,p/name)
 shutil.copy2(root/'stories/score.py',p/'score.py')
 shutil.copy2(root/'stories/art.mjs',p/'art.mjs')
 board=p/'board.py'

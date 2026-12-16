@@ -4,6 +4,9 @@ description: "Create an original animated Hindi horror, mystery or fictional sho
 ---
 # Direct an original short
 
+For voice production read VOICE.md. Assign an acting intention to each line. Audition the hook, emotional peak and payoff with voice_lab.py, retake weak phrases and check the mastered audio. Use the selected take cache in the episode folder. Preserve the user's requested language and actor choices.
+
+
 For original fiction, follow STORY.md before any production. Research the setting and similar plots, compare ten openings and three endings, plant two clues, then run story.py on the new brief. Reuse its generated episode config and continue through FICTION.md for video requests. For a standalone writing or research request return only the requested stage.
 
 Treat $ARGUMENTS as the requested premise. If only a genre is given, develop three original premises and select one with a visible clue that changes meaning. Read CLAUDE.md and FICTION.md. Use the workflow in FICTION.md, including actual local generation, inspection and repair.

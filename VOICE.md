@@ -1,0 +1,24 @@
+# Hindi voice direction
+
+Apply this pass to every new story and explainer. The default Hindi narrator is a conversational storyteller. Keep a consistent actor for each role. Indicate emotion through changing intention, sentence rhythm and word choice. Do not read directions aloud. Supertonic generates speech locally. The presets below are our own signal processing and timing instructions, not a native emotion parameter or a claim of human performance.
+
+## Listen first
+
+- [20 second performance](voice-lab/Emotions.mp3) and [dry then directed](voice-lab/Before-After.mp3). These two passes use the same synthesized takes and pause edits. Both passes are loudness normalized. A short gap separates them.
+- [Phone scene](voice-lab/Echo-Comparison.mp3). The first pass is the previously released performance and the second uses new takes and direction.
+- [New film](films/Doosri-Awaaz-Expressive.mp4) and [directed voice only](voice-lab/Doosri-Awaaz-Voice-V2.mp3). Original Echo and Ten directories are preserved for reproducibility. New episodes use the upgraded engine automatically.
+
+## Procedure for Claude
+1. Give each line one primary intention. Set a contrasting emotion on the next reaction only if the character has learned something new. Use Devanagari for spoken words, natural Hindi sentence order and short phrases. Expand numerals and pronounceable acronyms before inference. Keep one important word per line. Use speaker-specific phrasing and pauses. Avoid shouting punctuation on every line.
+2. For a new story, put emotion and optional controls directly on each brief beat before compiling with story.py. For a root config use delivery keyed by shot ID as in voice-lab/audition.json. Use a cast map to select M1–M5 or F1–F5 per shot. Use M5 for an intimate narrator, M2 for steady exposition, or audition alternatives. Preserve one style per identity, including flashbacks. For an exact imitation effect reuse the same style, speed, phrase, direction and take.
+3. Run python run.py setup once. From the repository root run python voice_lab.py voice-lab/audition.json cache/listen to hear the example, or replace the JSON with your project's film/config.json. Use a separate output directory. Auditions generate dry Hindi.wav, directed Performance.wav, MP3 versions, Compare.mp3 and timeline.json. Look for fallback=true for any unsupported emotion. Listen to the first question, the most emotional exchange, and the last line. Compare two readings of any stiff line. Change punctuation and pace first. Use take with a zero-based string index to request a fresh inference. Choose by ear. For a new episode run the audition inside its folder using python ../voice_lab.py film/config.json cache/listen so the final production reuses that folder's take cache.
+4. Run python run.py voice inside a scaffolded episode to rebuild the timeline, sound and preview. Inspect the timing before rendering. For root explainer projects use python run.py preview --project KEY. The root and new-story mixers process dry audio once per mix. Visual timing follows the recorded samples. Word estimates and stress placement are approximate. Mouth opening still follows speech amplitude.
+5. Verify the complete AAC track, listen on a phone and check pronunciation, emotional transitions, intelligibility under music and the last syllable. Lower strength when a voice sounds exaggerated or phasey. A hushed line is quiet voiced speech, not a literal whisper. Crying and laughter are suggested through prosody. No automatic actor-quality guarantee.
+
+## Profiles
+neutral, warm, joy, playful, curious, confused, excited, surprise, anxious, fear, panic, urgent, anger, sad, grief, hushed, suspense, dread, ominous, relief, pleading, confident, sleepy, hesitant, intimate. Aliases in performance.py include whisper, horror, alarm, खुशी, डर and गुस्सा. Unknown emotions fall back to neutral or curious for a question.
+
+Use strength 0–1.5 (1 by default), pace 0.8–1.25 relative to the chosen speed, pause_scale 0.4–1.6 for sustained internal quiet, gain_db −6 to +4, range_scale 0.65–1.6, phone true for a filtered phone call, and pitch for 2–32 semitone offsets from −6 to +6. Pitch changes are limited to 4.4 semitones in the processing stage. The emphasis must be verbatim in the spoken line. The script's following pause is separately controlled in milliseconds. Gain and pitch use relative changes around the original voice. For the cleanest natural read start with the preset alone.
+
+## Rebuild this performance
+Run python voice-lab/remaster.py at the root after setup. It creates EchoRemix once and leaves the original untouched. Inspect the preview and run python run.py render from EchoRemix. Inference may vary. See voice-lab/echo.json for selected retakes, tempo and emphasis. The final dark hold of ten repeated frames is intentional.

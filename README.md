@@ -17,6 +17,11 @@ Claude writes a new plot and scene code for each new topic. The standalone rende
 
 Use `/direct-fiction` with just a premise. Claude researches the setting and competing plots using its available web tools. [The story workflow](STORY.md) compares ten hooks, shortlists three, tests three endings and checks planted clues before compiling the script into production beats. Scores are editorial judgements. Source quality and plot originality still require review. See [the example brief](stories/relay.json), [preview](stories/relay-preview.jpg) and [film](films/Relay.mp4).
 
+## Expressive Hindi voice
+[Listen to 10 emotions](voice-lab/Emotions.mp3) · [Compare the phone scene](voice-lab/Echo-Comparison.mp3) · [Watch the remaster](films/Doosri-Awaaz-Expressive.mp4)
+
+New episodes apply [25 delivery profiles](VOICE.md) with actor-relative pitch, pauses and emphasis. Run `python voice_lab.py voice-lab/audition.json cache/listen` after setup. Original episodes retain their archived voices.
+
 ## Voice models
 [Download the offline Supertonic 3 pack](https://github.com/Nileshparmar835/new-gpt/releases/download/voice-models-v1/Supertonic-3.zip) or let setup fetch the pinned upstream files. The separate release keeps model weights outside Git history. It includes all four ONNX networks, ten voice styles, the Unicode index, configuration and model licence. The model is subject to [Open RAIL-M](extras/Supertonic-LICENSE), including paragraph 5 and Attachment A.
 

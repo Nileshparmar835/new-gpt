@@ -3,6 +3,9 @@ name: emotion-timing
 description: "Use for emotion timing. Place the longest pause before a genuine reveal and measure how long it lasts in the waveform."
 ---
 # Emotion Timing
+
+For voice production read VOICE.md. Assign an acting intention to each line. Audition the hook, emotional peak and payoff with voice_lab.py, retake weak phrases and check the mastered audio. Use the selected take cache in the episode folder. Preserve the user's requested language and actor choices.
+
 Input is $ARGUMENTS. For a project operation use its existing basename as KEY. For a new film use the subject and follow CLAUDE.md. Read analysis/production-rules.json and voice.py and dictionary.json first.
 
 1. Identify the affected beat, file or source observation. Preserve the last working version.

@@ -46,4 +46,32 @@ class StoryTests(unittest.TestCase):
  def test_out_of_order(self):
   self.plan["beats"][2]["stage"]="payoff"
   with self.assertRaises(ValueError):self.compile(self.plan)
+class PerformanceTests(unittest.TestCase):
+ def test_profiles(self):
+  import performance as p,numpy as np
+  self.assertEqual(len(p.PRESETS),25)
+  sr=48000
+  x=.2*np.sin(np.arange(sr//3)*2*np.pi*170/sr)
+  for mood in p.PRESETS:
+   d=p.direction(mood,"आवाज़")
+   y=p.act(x,sr,"आवाज़",d)
+   self.assertTrue(np.isfinite(y).all() and len(y)==len(x) and max(abs(y))<1)
+  self.assertEqual(p.direction("डर","आवाज़")["profile"],"fear")
+  self.assertTrue(p.direction("unknown","आवाज़")["fallback"])
+ def test_pause(self):
+  import performance as p,numpy as np
+  a=np.r_[np.ones(8000),np.zeros(16000),np.ones(8000)]
+  b=p.retime(a,48000,.55)
+  self.assertLess(len(b),len(a))
+  self.assertEqual(a.sum(),b.sum())
+ def test_strength(self):
+  from performance import direction
+  with self.assertRaises(ValueError):direction("joy","हाँ",{"strength":9})
+  with self.assertRaises(ValueError):direction("fear","हाँ",{"emphasis":"गलत"})
+ def test_compiled_delivery(self):
+  from story import compile_plan,read
+  brief=read(P("stories/relay.json"))
+  brief["beats"][0].update(emphasis="रेस",strength=1.15)
+  cfg,_=compile_plan(brief)
+  self.assertEqual(cfg["delivery"]["monitor"]["emphasis"],"रेस")
 if __name__=='__main__':unittest.main()

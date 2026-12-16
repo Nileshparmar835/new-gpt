@@ -110,6 +110,11 @@ def compile_plan(plan, previous=()):
             check(type(idx) is int and 1 <= idx <= len(sources), "Bad source reference")
             used.add(idx)
         cfg["cast"][b["id"]] = b["voice"]
+        options={k:b[k] for k in ("pitch","gain_db","range_scale","pace","pause_scale","strength","emphasis","phone") if k in b}
+        if options:
+            from performance import direction
+            direction(b["emotion"], b["line"],options)
+            cfg.setdefault("delivery",{})[b["id"]]=options
         cfg["beats"].append([b["line"], b["emotion"], b["speed"], b["pause"], b["id"], b["fx"]])
     check(len(used) >= 2, "Link research to at least two beats")
     check(len({c["plant"] for c in plan["clues"]}) >= 2, "Plant two distinct clues")
