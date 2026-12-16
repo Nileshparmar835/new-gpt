@@ -1,0 +1,2 @@
+# Story beats
+Tanker starts with infrastructure, uses a corner as the test and follows the vehicle out. Expressway and reflective strips move from ordinary maintenance to a night demonstration. The farm swaps a winter field for a diagram, then returns to the crop. Heater and brazier stage a household habit before opening a wall to the audience. Taxi uses altitude and a convoy to escalate the question. Mixer contrasts a party and a technical insert. Diary contrasts individual attention with a crowd, then comes back to service.

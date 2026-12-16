@@ -1,0 +1,17 @@
+{
+  "name": "studio",
+  "version": "1.0.0",
+  "description": "Hindi 2.5D short film renderer",
+  "main": "stage.mjs",
+  "scripts": {
+    "test": "python tests.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "three": "^0.180.0"
+  }
+}

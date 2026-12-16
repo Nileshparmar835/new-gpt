@@ -1,0 +1,4 @@
+# Street stories
+At 00:01 the diary seller fills the centre with pin eyes, a bent brow, a dark hair cap and a checked apron. At 00:13 the mixer argument stages two round heads above thin limbs in front of striped cloth. Keep faces legible at phone size. Bake small irregularities into walls and cloth. Use dark plum contours, warm ochre skin and a single high contrast costume colour per actor. Avoid continuous subtitles.
+ 
+The heater room around 00:43 has amber spill against blue shadows. The mountain pass around 00:31 layers hard road edges against softer ridges. Keep a near counter, a character plane and a more distant street. Move the near plane faster. For an interior mechanism, simplify to flat contrasting marks as in the farm chart around 00:49 or diary brain around 00:34. Estimated working vertical FOV 45–55°, chosen for staging, not extracted lens metadata.

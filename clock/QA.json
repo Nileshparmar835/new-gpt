@@ -1,0 +1,26 @@
+{
+  "expected": 97,
+  "decoded": 97,
+  "darkOrWhite": [],
+  "nearDuplicate": [],
+  "medianDelta": 4.6709265689300405,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "duration": "3.233333",
+      "bit_rate": "3495580"
+    },
+    {
+      "codec_name": "aac",
+      "avg_frame_rate": "0/0",
+      "duration": "3.230000",
+      "sample_rate": "48000",
+      "bit_rate": "192891"
+    }
+  ],
+  "levels": "\n\n  Integrated loudness:\n    I:         -15.5 LUFS\n    Threshold: -26.2 LUFS\n\n  Loudness range:\n    LRA:        20.2 LU\n    Threshold: -36.2 LUFS\n    LRA low:   -36.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -1.3 dBFS\n[out#0/null @ 0x55d39e469d00] video:42KiB audio:304KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe=   97 fps=0.0 q=-0.0 Lsize=N/A time=00:00:03.23 bitrate=N/A speed=21.5x    \n"
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "camera": [
+      245,
+      441,
+      1.07,
+      25,
+      -32,
+      0.4
+    ],
+    "action": "Garlanded portrait and a dying lamp",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      159,
+      493,
+      0.97,
+      101,
+      -7,
+      0.56
+    ],
+    "action": "Approach the shut cupboard",
+    "face": "shock"
+  },
+  {
+    "camera": [
+      230,
+      596,
+      1.18,
+      -28,
+      51,
+      0.21
+    ],
+    "action": "A boy plays with a spinning top",
+    "face": "memory"
+  },
+  {
+    "camera": [
+      270,
+      515,
+      0.95,
+      -9,
+      14,
+      0.2
+    ],
+    "action": "Mother guides him into hiding",
+    "face": "alarm"
+  },
+  {
+    "camera": [
+      310,
+      439,
+      1.33,
+      43,
+      -55,
+      0.33
+    ],
+    "action": "Her hand signals silence",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      270,
+      485,
+      1.22,
+      0,
+      0,
+      0.36
+    ],
+    "action": "Closing doors frame the count",
+    "face": "shock"
+  },
+  {
+    "camera": [
+      273,
+      440,
+      1.13,
+      -8,
+      -17,
+      0.27
+    ],
+    "action": "A red scarf through the gap",
+    "face": "memory"
+  },
+  {
+    "camera": [
+      256,
+      425,
+      1.4,
+      10,
+      -26,
+      0.48
+    ],
+    "action": "A face turns towards the sound",
+    "face": "alarm"
+  },
+  {
+    "camera": [
+      270,
+      461,
+      2.07,
+      1,
+      -15,
+      0.85
+    ],
+    "action": "Eyes in the dark",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      252,
+      509,
+      0.92,
+      25,
+      33,
+      0.12
+    ],
+    "action": "Blue police light washes over the rescue",
+    "face": "shock"
+  },
+  {
+    "camera": [
+      271,
+      431,
+      1.24,
+      27,
+      -21,
+      0.22
+    ],
+    "action": "A scarf disappears through the doorway",
+    "face": "memory"
+  },
+  {
+    "camera": [
+      270,
+      503,
+      0.93,
+      -28,
+      -53,
+      0.28
+    ],
+    "action": "Monsoon night at the old house",
+    "face": "alarm"
+  },
+  {
+    "camera": [
+      225,
+      496,
+      1.08,
+      57,
+      -31,
+      0.23
+    ],
+    "action": "He hears a knock behind him",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      270,
+      485,
+      1.44,
+      0,
+      8,
+      1.18
+    ],
+    "action": "A lock rattles",
+    "face": "shock"
+  },
+  {
+    "camera": [
+      270,
+      499,
+      2.22,
+      0,
+      0,
+      0.36
+    ],
+    "action": "His hand shakes at the latch",
+    "face": "memory"
+  },
+  {
+    "camera": [
+      270,
+      534,
+      1.24,
+      0,
+      18,
+      0.09
+    ],
+    "action": "Two leaves of the cupboard swing apart",
+    "face": "alarm"
+  },
+  {
+    "camera": [
+      270,
+      579,
+      1.23,
+      0,
+      -21,
+      0.44
+    ],
+    "action": "The child is still there",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      270,
+      450,
+      1.49,
+      0,
+      -4,
+      0.22
+    ],
+    "action": "Match the hair and eyebrow mark",
+    "face": "shock"
+  },
+  {
+    "camera": [
+      269,
+      555,
+      1.76,
+      -6,
+      0,
+      0.24
+    ],
+    "action": "A tear runs down his cheek",
+    "face": "memory"
+  },
+  {
+    "camera": [
+      269,
+      547,
+      1.6,
+      10,
+      7,
+      0.42
+    ],
+    "action": "He pleads with someone behind Rohan",
+    "face": "alarm"
+  },
+  {
+    "camera": [
+      237,
+      449,
+      1.28,
+      -36,
+      -36,
+      0.23
+    ],
+    "action": "Rohan turns",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      263,
+      447,
+      1.06,
+      82,
+      -48,
+      0.45
+    ],
+    "action": "Mother emerges in the blue light",
+    "face": "shock"
+  },
+  {
+    "camera": [
+      171,
+      485,
+      1,
+      120,
+      -45,
+      0.22
+    ],
+    "action": "Drift from his shoulder into the mirror",
+    "face": "memory"
+  },
+  {
+    "camera": [
+      295,
+      434,
+      1.21,
+      0,
+      -31,
+      0.56
+    ],
+    "action": "The scar and scarf return",
+    "face": "alarm"
+  }
+]

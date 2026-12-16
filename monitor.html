@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Stage monitor</title>
+<style>body{margin:0;background:#171820;color:white;text-align:center}canvas{height:90vh;display:block;margin:auto}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<button id="play">Play mix</button>
+<script type=module>
+import * as T from 'three'
+import {stage} from './stage.mjs'
+const key=location.search.slice(1)||'demo',read=async p=>(await fetch(p+'.json')).json()
+const cfg=await read(key+'/config'),rules=await read('analysis/production-rules'),beats=await read(key+'/timeline'),amp=await read(key+'/env'),{shots,world}=await import('./'+cfg.module+'.mjs')
+const src=document.createElement('canvas'),w=src.width=cfg.landscape?960:540,h=src.height=cfg.landscape?540:960,draw=stage(src.getContext('2d'),rules,w,h)
+let show=()=>{},mode='cpu'
+try{
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}),tex=new T.CanvasTexture(src),scene=new T.Scene(),cam=new T.OrthographicCamera(-1,1,1,-1,0,2)
+cam.position.z=1;renderer.setSize(w,h,false)
+scene.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:{plate:{value:tex}},vertexShader:'varying vec2 v; void main(){ v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'uniform sampler2D plate; varying vec2 v; void main(){vec3 c=texture2D(plate,v).rgb; gl_FragColor=vec4(c*(1.02-0.04*length(v-0.5)),1.); }'})))
+show=()=>{tex.needsUpdate=true;renderer.render(scene,cam)}
+document.body.append(renderer.domElement);mode='WebGL'
+}catch{document.body.append(src)}
+function frame(t){const b=beats.find(s=>t<s.until)||beats.at(-1);draw(t,b,shots[b.n-1],amp[Math.floor(t*30)]||0,world);show()}
+frame(.54);window.ready=mode
+document.querySelector('button').onclick=async()=>{
+ const audio=new AudioContext(),node=audio.createBufferSource();node.buffer=await audio.decodeAudioData(await (await fetch(key+'/Mix.wav')).arrayBuffer());node.connect(audio.destination)
+ const start=audio.currentTime;node.start();function tick(){let t=audio.currentTime-start;frame(t);if(t<node.buffer.duration)requestAnimationFrame(tick)}tick()
+}
+</script>

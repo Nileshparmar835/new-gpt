@@ -1,0 +1,2 @@
+# Editorial hypotheses
+The tea stall changes fastest by estimated shot duration. Reuse its reaction cuts for jokes. Keep a longer uninterrupted view for an experiment. The taxi and heater clips use directional blur to change location. Preserve a fixed anchor across a fast cut to avoid disorientation. Give the viewer one clue before the explanation, then let a character test it. These are interpretations without audience analytics.

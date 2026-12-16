@@ -1,0 +1,302 @@
+[
+  {
+    "camera": [
+      270,
+      475,
+      0.95,
+      0,
+      77,
+      0.3
+    ],
+    "action": "Night. A second pair of eyes under the bed",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      280,
+      478,
+      1.07,
+      -10,
+      0,
+      0.25
+    ],
+    "action": "The playhead begins to move",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      270,
+      459,
+      1.39,
+      -14,
+      -30,
+      0.35
+    ],
+    "action": "Recognition in the phone light",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      270,
+      516,
+      0.96,
+      0,
+      -26,
+      0.1
+    ],
+    "action": "A memory of tea with Mum",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      243,
+      485,
+      0.89,
+      24,
+      7,
+      0.22
+    ],
+    "action": "He starts a new recording",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      270,
+      457,
+      1.02,
+      -50,
+      51,
+      0.32
+    ],
+    "action": "The bedside clock reads 02:13",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      176,
+      526,
+      1.64,
+      -16,
+      -21,
+      0.31
+    ],
+    "action": "His sleeping lips move",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      171,
+      526,
+      1.48,
+      98,
+      193,
+      0.52
+    ],
+    "action": "Tilt beneath the mattress",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      268,
+      722,
+      1.97,
+      3,
+      5,
+      0.4
+    ],
+    "action": "Something tries the words",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      272,
+      416,
+      2.04,
+      0,
+      -7,
+      0.37
+    ],
+    "action": "Eyes dart to the side",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      270,
+      437,
+      1.05,
+      0,
+      20,
+      0.28
+    ],
+    "action": "The seventh trace",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      270,
+      727,
+      2.05,
+      0,
+      -8,
+      0.39
+    ],
+    "action": "The same mouth in the dark",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      268,
+      463,
+      1.21,
+      -16,
+      -26,
+      0.26
+    ],
+    "action": "He lowers the phone",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      270,
+      421,
+      0.93,
+      0,
+      43,
+      0.27
+    ],
+    "action": "Three knocks at the end of the corridor",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      268,
+      500,
+      1.24,
+      0,
+      109,
+      0.27
+    ],
+    "action": "A shadow crosses the strip of light",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      264,
+      506,
+      1,
+      5,
+      -27,
+      0.17
+    ],
+    "action": "A thumb hits call",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      268,
+      476,
+      1.19,
+      11,
+      -42,
+      0.38
+    ],
+    "action": "He shouts into the phone",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      270,
+      464,
+      1.19,
+      0,
+      -24,
+      0.2
+    ],
+    "action": "Mother sees someone opposite",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      215,
+      523,
+      0.98,
+      45,
+      -12,
+      0.16
+    ],
+    "action": "The silhouette in her chair",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      266,
+      443,
+      1.07,
+      24,
+      8,
+      0.17
+    ],
+    "action": "The visitor leans forward",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      271,
+      455,
+      1.51,
+      0,
+      -15,
+      0.32
+    ],
+    "action": "A smile too wide",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      274,
+      432,
+      1.42,
+      -4,
+      -12,
+      0.29
+    ],
+    "action": "She repeats the phrase",
+    "face": "uneasy"
+  },
+  {
+    "camera": [
+      269,
+      486,
+      1.15,
+      1,
+      0,
+      0.14
+    ],
+    "action": "He cuts the connection",
+    "face": "watch"
+  },
+  {
+    "camera": [
+      264,
+      497,
+      0.9,
+      7,
+      30,
+      0.21
+    ],
+    "action": "A different door, the same three knocks",
+    "face": "dread"
+  },
+  {
+    "camera": [
+      270,
+      522,
+      1.17,
+      0,
+      -58,
+      0.58
+    ],
+    "action": "The voice returns through the wood",
+    "face": "uneasy"
+  }
+]
