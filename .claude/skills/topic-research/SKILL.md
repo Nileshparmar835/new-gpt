@@ -3,6 +3,9 @@ name: topic-research
 description: "Use for topic research. List verifiable propositions with primary sources, dates and remaining uncertainty."
 ---
 # Topic Research
+
+For original fiction, follow STORY.md before any production. Research the setting and similar plots, compare ten openings and three endings, plant two clues, then run story.py on the new brief. Reuse its generated episode config and continue through FICTION.md for video requests. For a standalone writing or research request return only the requested stage.
+
 Input is $ARGUMENTS. For a project operation use its existing basename as KEY. For a new film use the subject and follow CLAUDE.md. Read analysis/production-rules.json and demo/Direction.md and demo.json first.
 
 1. Identify the affected beat, file or source observation. Preserve the last working version.

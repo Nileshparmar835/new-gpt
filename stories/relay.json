@@ -1,0 +1,453 @@
+{
+  "topic": "आठवीं लेन",
+  "module": "relay",
+  "question": "खाली स्टेडियम में किसकी दौड़ चल रही है?",
+  "false_belief": "पुराना गार्ड फँसा है। उसे बाहर निकालना होगा।",
+  "prediction": "A ghost will reach the booth and attack the narrator.",
+  "rewrite": "Cut the warning about a curse. Give the runner a familiar reason to pass a torch. Let the camera identify the replacement.",
+  "invented": "The night shift, missing guard, impossible laps and transfer are fictional. The camera behavior supplies the clue.",
+  "sources": [
+    {
+      "url": "https://worldathletics.org/download/download?filename=9974fd0f-d3c7-4f2b-ab0a-49405bd95761.pdf&urlslug=C2.1+Technical+Rules#page=31",
+      "finding": "Rule 19.13 describes an image assembled over time at the finish line.",
+      "limitation": "A sporting timing specification supplies the setting. It says nothing about night surveillance."
+    },
+    {
+      "url": "https://support.finishlynx.com/troubleshoot/camera/etherlynx-camera/capture/when-to-capture",
+      "finding": "The operator can enable capture before a crossing. An optional automatic mode retains triggered motion.",
+      "limitation": "Establish that the operator switches capture on. Do not imply that all cameras always record."
+    }
+  ],
+  "hooks": [
+    {
+      "line": "खाली स्टेडियम में अभी किसी ने रेस जीती है।",
+      "visual": "A single runner prints onto the monitor above an empty floodlit track.",
+      "reason": "The image contradicts the spoken location immediately.",
+      "scores": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "line": "उस रात मेरी ड्यूटी सिर्फ़ आठ चक्कर की थी।",
+      "visual": "Guard signs a shift register marked eight.",
+      "reason": "Shift length becomes a clue on replay.",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5
+      ]
+    },
+    {
+      "line": "मेरे पापा तीन साल बाद एक फोटो में मिले।",
+      "visual": "A son touches a uniform badge on the monitor.",
+      "reason": "Personal stakes, but changes the relationship in this draft.",
+      "scores": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "मैंने कैमरा बंद किया। टाइमर फिर भी चलता रहा।",
+      "visual": "A timer glows after shutdown.",
+      "reason": "A technical puzzle would require a different payoff.",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        3,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "line": "वो हर चक्कर में एक लेन पास आ रहा था।",
+      "visual": "Overhead lanes light in sequence.",
+      "reason": "Excellent countdown, gives away the midpoint.",
+      "scores": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "line": "वॉचमैन की टॉर्च किसने जलाई?",
+      "visual": "A light rolls into the empty booth.",
+      "reason": "Concrete prop but the threat is still remote.",
+      "scores": [
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "line": "दो बजे किसी ने फिनिश लाइन पे मेरा नाम लिया।",
+      "visual": "A speaker crackles above empty seats.",
+      "reason": "Strong sound cue, weaker connection to the transfer.",
+      "scores": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "line": "नौकरी के पहले दिन ही मुझे मेडल मिला।",
+      "visual": "An empty podium with a medal.",
+      "reason": "Invites curiosity but introduces another prop.",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "line": "मैंने एक ही आदमी को आठ बार जीतते देखा।",
+      "visual": "Eight strips line up on a desk.",
+      "reason": "Impossible count gives the viewer a clear puzzle.",
+      "scores": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "line": "बस एक गलती की। मैंने हाथ आगे कर दिया।",
+      "visual": "A palm reaches through the booth window.",
+      "reason": "Strong regret but little sense of place.",
+      "scores": [
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "twists": [
+    {
+      "line": "आठवीं लेन में अब मैं दौड़ रहा था।",
+      "visual": "Replay the opening monitor framing with the narrator wearing the same red watch.",
+      "reason": "The guard handed over a relay baton disguised as his torch. The rescue is a shift change.",
+      "scores": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "line": "वो मेरे पीछे खड़ा था।",
+      "visual": "A face appears in the glass.",
+      "reason": "Predictable and ignores the numbered laps.",
+      "scores": [
+        2,
+        2,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "line": "सुबह पता चला कि स्टेडियम था ही नहीं।",
+      "visual": "An abandoned lot at dawn.",
+      "reason": "Erases the physical evidence instead of explaining it.",
+      "scores": [
+        3,
+        1,
+        2,
+        4,
+        2
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "stage": "hook",
+      "id": "monitor",
+      "voice": "M5",
+      "speed": 1.04,
+      "pause": 210,
+      "emotion": "stunned",
+      "fx": "bell",
+      "line": "खाली स्टेडियम में अभी किसी ने रेस जीती है।",
+      "visual": "A single runner prints onto the monitor above an empty floodlit track."
+    },
+    {
+      "stage": "setup",
+      "id": "shift",
+      "voice": "M5",
+      "speed": 1.08,
+      "pause": 100,
+      "emotion": "casual",
+      "fx": "keys",
+      "line": "कल मेरी पहली नाइट ड्यूटी थी।",
+      "visual": "A red watch catches light as I sign in."
+    },
+    {
+      "stage": "setup",
+      "id": "sensor",
+      "voice": "M5",
+      "speed": 1.07,
+      "pause": 100,
+      "emotion": "curious",
+      "fx": "click",
+      "line": "कैमरा चेक करने के लिए मैंने रिकॉर्डिंग चालू की।",
+      "visual": "Finger presses capture and the indicator comes on.",
+      "source": 2
+    },
+    {
+      "stage": "setup",
+      "id": "line",
+      "voice": "M5",
+      "speed": 1.05,
+      "pause": 170,
+      "emotion": "plain",
+      "fx": "hum",
+      "line": "ये कैमरा सिर्फ़ फिनिश लाइन पे जो गुज़रता है, उसे रिकॉर्ड करता है।",
+      "visual": "The timing image builds from successive crossings.",
+      "source": 1
+    },
+    {
+      "stage": "clue",
+      "id": "torch",
+      "voice": "M5",
+      "speed": 1.0,
+      "pause": 220,
+      "emotion": "wary",
+      "fx": "beep",
+      "line": "स्क्रीन पे एक आदमी दिखा। हाथ में पीली टॉर्च थी।",
+      "visual": "A yellow torch with a taped handle swings like a baton."
+    },
+    {
+      "stage": "clue",
+      "id": "badge",
+      "voice": "M5",
+      "speed": 1.05,
+      "pause": 200,
+      "emotion": "surprised",
+      "fx": "metal",
+      "line": "अरे, ये तो शिंदे काका थे! पहले यहाँ गार्ड थे।",
+      "visual": "Match the badge to an old staff portrait."
+    },
+    {
+      "stage": "clue",
+      "id": "missing",
+      "voice": "M5",
+      "speed": 0.95,
+      "pause": 310,
+      "emotion": "quiet",
+      "fx": "wind",
+      "line": "तीन महीने से लापता थे।",
+      "visual": "Dust has settled on his uncollected pay envelope."
+    },
+    {
+      "stage": "escalation",
+      "id": "eight",
+      "voice": "M5",
+      "speed": 1.05,
+      "pause": 130,
+      "emotion": "counting",
+      "fx": "tick",
+      "line": "पहले आठवीं लेन में दिखे। फिर सातवीं में।",
+      "visual": "Two successive strips light up one lane apart."
+    },
+    {
+      "stage": "escalation",
+      "id": "six",
+      "voice": "M5",
+      "speed": 0.94,
+      "pause": 270,
+      "emotion": "worried",
+      "fx": "tick",
+      "line": "फिर छठी।",
+      "visual": "Mark the shortening distance to the booth."
+    },
+    {
+      "stage": "escalation",
+      "id": "empty",
+      "voice": "M5",
+      "speed": 1.1,
+      "pause": 190,
+      "emotion": "panic",
+      "fx": "breath",
+      "line": "मैंने बाहर झाँका। पूरा मैदान खाली था।",
+      "visual": "An uninterrupted wide shot from the window shows no runner."
+    },
+    {
+      "stage": "escalation",
+      "id": "one",
+      "voice": "M5",
+      "speed": 1.12,
+      "pause": 150,
+      "emotion": "alarmed",
+      "fx": "pulse",
+      "line": "वापस देखा तो पहली लेन में थे। ठीक मेरी खिड़की के नीचे।",
+      "visual": "The monitor shows the closest lane."
+    },
+    {
+      "stage": "escalation",
+      "id": "voice",
+      "voice": "M5",
+      "speed": 0.97,
+      "pause": 245,
+      "emotion": "listen",
+      "fx": "knock",
+      "line": "तभी खिड़की के नीचे से आवाज़ आई।",
+      "visual": "Show an open palm and the tip of the torch."
+    },
+    {
+      "stage": "choice",
+      "id": "ask",
+      "voice": "M2",
+      "speed": 0.98,
+      "pause": 330,
+      "emotion": "exhausted",
+      "fx": "breath",
+      "line": "बेटा, ज़रा ये पकड़ना। मैं ऊपर आ जाऊँ।",
+      "visual": "The guard reaches up, seemingly unable to climb."
+    },
+    {
+      "stage": "choice",
+      "id": "take",
+      "voice": "M5",
+      "speed": 1.06,
+      "pause": 175,
+      "emotion": "urgent",
+      "fx": "click",
+      "line": "मैंने टॉर्च पकड़ ली।",
+      "visual": "Red watch and taped handle meet through the gap."
+    },
+    {
+      "stage": "reveal",
+      "id": "free",
+      "voice": "M5",
+      "speed": 1.04,
+      "pause": 150,
+      "emotion": "startled",
+      "fx": "footstep",
+      "line": "काका आराम से उठे। मेरी कुर्सी पे बैठ गए।",
+      "visual": "He slips into my chair without using the offered hand."
+    },
+    {
+      "stage": "reveal",
+      "id": "end",
+      "voice": "M2",
+      "speed": 0.93,
+      "pause": 340,
+      "emotion": "relieved",
+      "fx": "sigh",
+      "line": "चलो। अब मेरी ड्यूटी ख़त्म।",
+      "visual": "The guard takes off his shoes."
+    },
+    {
+      "stage": "reveal",
+      "id": "ding",
+      "voice": "M5",
+      "speed": 1.0,
+      "pause": 320,
+      "emotion": "dread",
+      "fx": "bell",
+      "line": "कैमरा फिर बीप हुआ।",
+      "visual": "The monitor starts drawing a new strip. The yellow torch and red watch are together."
+    },
+    {
+      "stage": "payoff",
+      "id": "loop",
+      "voice": "M5",
+      "speed": 0.9,
+      "pause": 620,
+      "emotion": "realisation",
+      "fx": "thud",
+      "line": "आठवीं लेन में अब मैं दौड़ रहा था।",
+      "visual": "Replay the opening monitor framing with the narrator wearing the same red watch."
+    }
+  ],
+  "clues": [
+    {
+      "plant": "shift",
+      "first": "A red watch establishes the time.",
+      "resolve": "loop",
+      "meaning": "The watch identifies the new runner."
+    },
+    {
+      "plant": "torch",
+      "first": "An ordinary night guard carries a light.",
+      "resolve": "ding",
+      "meaning": "The torch changes hands like a relay baton."
+    },
+    {
+      "plant": "eight",
+      "first": "The runner is closing in.",
+      "resolve": "loop",
+      "meaning": "The eighth lane starts each new shift."
+    }
+  ]
+}

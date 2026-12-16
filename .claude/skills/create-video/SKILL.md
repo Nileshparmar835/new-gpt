@@ -3,6 +3,9 @@ name: create-video
 description: "Use for create video. Take the argument as a topic and execute CLAUDE.md through delivery. Author a fresh JSON and scene module for it."
 ---
 # Create Video
+
+For original fiction, follow STORY.md before any production. Research the setting and similar plots, compare ten openings and three endings, plant two clues, then run story.py on the new brief. Reuse its generated episode config and continue through FICTION.md for video requests. For a standalone writing or research request return only the requested stage.
+
 For fiction or suspense, immediately follow .claude/skills/direct-fiction/SKILL.md and FICTION.md with the requested premise instead of the explainer example below.
 Input is $ARGUMENTS. For a project operation use its existing basename as KEY. For a new film use the subject and follow CLAUDE.md. Read analysis/production-rules.json and CLAUDE.md and run.py first.
 

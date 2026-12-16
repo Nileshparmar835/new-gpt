@@ -13,6 +13,10 @@ Claude writes a new plot and scene code for each new topic. The standalone rende
 | [दस तक गिनना](films/Ten-Hindi-Horror.mp4) | [Ten](Ten) • flashback and mirror reveal | [24 shots](Ten/film/Preview.jpg) |
 | [गुलाब शरबत](films/Gulab-Sharbat.mp4) | [Demo](demo) • science story | [21 shots](demo/Preview.jpg) |
 
+## Research and suspense
+
+Use `/direct-fiction` with just a premise. Claude researches the setting and competing plots using its available web tools. [The story workflow](STORY.md) compares ten hooks, shortlists three, tests three endings and checks planted clues before compiling the script into production beats. Scores are editorial judgements. Source quality and plot originality still require review. See [the example brief](stories/relay.json), [preview](stories/relay-preview.jpg) and [film](films/Relay.mp4).
+
 ## Voice models
 [Download the offline Supertonic 3 pack](https://github.com/Nileshparmar835/new-gpt/releases/download/voice-models-v1/Supertonic-3.zip) or let setup fetch the pinned upstream files. The separate release keeps model weights outside Git history. It includes all four ONNX networks, ten voice styles, the Unicode index, configuration and model licence. The model is subject to [Open RAIL-M](extras/Supertonic-LICENSE), including paragraph 5 and Attachment A.
 

@@ -18,4 +18,32 @@ class Test(unittest.TestCase):
     qa=json.loads((d/'QA.json').read_text());self.assertEqual(qa['expected'],qa['decoded']);self.assertFalse(qa['darkOrWhite'])
     timeline=json.loads((d/'timeline.json').read_text(encoding='utf8'));self.assertEqual(len(timeline),n)
     for x,y in zip(timeline,timeline[1:]):self.assertAlmostEqual(x['until'],y['start'])
+class StoryTests(unittest.TestCase):
+ def setUp(self):
+  from story import compile_plan,read
+  self.plan=read(P("stories/relay.json"))
+  self.compile=compile_plan
+ def test_compilation(self):
+  cfg,r=self.compile(self.plan)
+  self.assertEqual(r["shortlist"],[1,5,2])
+  self.assertEqual(cfg["beats"][-1][0],r["ending"])
+  self.assertEqual(cfg["cast"]["ask"],"M2")
+ def test_recycled_ending(self):
+  with self.assertRaises(ValueError):
+   self.compile(self.plan,[("different",self.plan["beats"][-1]["line"])])
+ def test_bad_sources(self):
+  self.plan["sources"].pop()
+  with self.assertRaises(ValueError):self.compile(self.plan)
+ def test_duplicate(self):
+  self.plan["hooks"][2]=self.plan["hooks"][1]
+  with self.assertRaises(ValueError):self.compile(self.plan)
+ def test_late_clue(self):
+  self.plan["clues"][0]["plant"]="loop"
+  with self.assertRaises(ValueError):self.compile(self.plan)
+ def test_payoff(self):
+  self.plan["beats"][-1]["line"]="और फिर मेरी आँख खुल गई।"
+  with self.assertRaises(ValueError):self.compile(self.plan)
+ def test_out_of_order(self):
+  self.plan["beats"][2]["stage"]="payoff"
+  with self.assertRaises(ValueError):self.compile(self.plan)
 if __name__=='__main__':unittest.main()

@@ -10,5 +10,11 @@ p.mkdir()
 for name in ['run.py','voice.py','stage.mjs','art.mjs','render.mjs','export.py','board.py','dictionary.json','requirements.txt','package.json','package-lock.json','models.lock','THIRD-PARTY.md']:
  shutil.copy2(root/'Echo'/name,p/name)
 for name in ['analysis','extras']:shutil.copytree(root/name,p/name)
+shutil.copy2(root/'stories/score.py',p/'score.py')
+shutil.copy2(root/'stories/art.mjs',p/'art.mjs')
+board=p/'board.py'
+board.write_text(board.read_text().replace('ECHO    •    FRAME PLAN','STORY   •    FRAME PLAN'),encoding='utf8')
+stage=p/'stage.mjs'
+stage.write_text(stage.read_text().replace('(b.n===14&&u>.32&&u<.55)||(b.n===24&&u<.16)||b.n===23',"b.fx==='thud'&&u<.1"))
 print('New engine directory',p)
-print('Follow FICTION.md to author film/config.json, the scene module and score.py.')
+print('Follow STORY.md to compile the brief, then author the scene module.')

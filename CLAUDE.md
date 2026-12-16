@@ -1,4 +1,7 @@
 # Start here
+
+For original fiction, follow STORY.md before any production. Research the setting and similar plots, compare ten openings and three endings, plant two clues, then run story.py on the new brief. Reuse its generated episode config and continue through FICTION.md for video requests. For a standalone writing or research request return only the requested stage.
+
 For original fiction, horror, mystery, suspense, or a request like the Echo and Ten episodes, read FICTION.md and .claude/skills/direct-fiction/SKILL.md and follow their production path. Use ordinary Hindi by default. Keep the single-narrator path below for educational films. The three released examples are in films/. Never overwrite them. Use the actual render tools and report any missing dependency.
  
 # Streetlight • production controller
