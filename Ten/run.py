@@ -22,6 +22,7 @@ if __name__=='__main__':
   sp.run([sys.executable,'-m','pip','install','-r','requirements.txt'],check=True)
   sp.run([shutil.which('npm'),'ci'],check=True)
   models()
+ elif step=='models':models()
  elif step=='voice':
   models()
   from voice import build
@@ -38,4 +39,4 @@ if __name__=='__main__':
  elif step=='check':
   from export import qa
   qa(Path('film'))
- else:sys.exit('setup | voice | preview | score | render | check')
+ else:sys.exit('setup | models | voice | preview | score | render | check')
