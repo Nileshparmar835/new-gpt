@@ -13,6 +13,11 @@ Claude writes a new plot and scene code for each new topic. The standalone rende
 | [दस तक गिनना](films/Ten-Hindi-Horror.mp4) | [Ten](Ten) • flashback and mirror reveal | [24 shots](Ten/film/Preview.jpg) |
 | [गुलाब शरबत](films/Gulab-Sharbat.mp4) | [Demo](demo) • science story | [21 shots](demo/Preview.jpg) |
 
+## Voice models
+[Download the offline Supertonic 3 pack](https://github.com/Nileshparmar835/new-gpt/releases/download/voice-models-v1/Supertonic-3.zip) or let setup fetch the pinned upstream files. The separate release keeps model weights outside Git history. It includes all four ONNX networks, ten voice styles, the Unicode index, configuration and model licence. The model is subject to [Open RAIL-M](extras/Supertonic-LICENSE), including paragraph 5 and Attachment A.
+
+Extract the pack into this repository so that models/onnx/tts.json exists. Run `python run.py models` to verify all 17 upstream files. Archive SHA-256 is `a3602f002390ba7d279106f1f49fa9e991db3d4154a776458a7255fe1763cb27`.
+
 ## Rebuild the latest horror episode
 
     git clone https://github.com/Nileshparmar835/new-gpt.git
